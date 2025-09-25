@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Muteba Muteba Junior</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #f5f5f5; padding: 20px; color: #333; }
+    .cv-container { max-width: 1000px; margin: auto; background: #fff; display: flex; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    
+    /* Colonne gauche */
+    .left-col { width: 35%; background: #0f4c75; color: #fff; padding: 20px; }
+    .profile { text-align: center; margin-bottom: 20px; }
+    .profile img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 10px; border: 3px solid #bbe1fa; }
+    .profile h2 { font-size: 20px; font-weight: 700; }
+    .profile h4 { font-size: 14px; font-weight: 400; color: #bbe1fa; }
+    
+    .section { margin-bottom: 20px; page-break-inside: avoid; }
+    .section h3 { font-size: 14px; font-weight: 600; margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.3); padding-bottom: 5px; text-transform: uppercase; color: #bbe1fa; }
+    .section ul { list-style: none; }
+    .section li { margin-bottom: 6px; font-size: 14px; }
+    .section i { margin-right: 8px; color: #bbe1fa; }
+    .skills-list li, .qualities-list li, .interests-list li { background: rgba(255,255,255,0.1); display: inline-block; margin: 3px; padding: 5px 10px; border-radius: 3px; font-size: 13px; }
+    
+    /* Colonne droite */
+    .right-col { width: 65%; padding: 20px; }
+    .header { border-bottom: 2px solid #0f4c75; margin-bottom: 20px; padding-bottom: 10px; text-align: center; page-break-inside: avoid; }
+    .header .name { font-size: 26px; font-weight: 700; }
+    .header .title { font-size: 16px; font-weight: 400; color: #0f4c75; }
+    .header .description { font-size: 13px; font-style: italic; margin-top: 5px; }
+    
+    .right-section { margin-bottom: 20px; page-break-inside: avoid; }
+    .right-section h3 { font-size: 16px; font-weight: 600; margin-bottom: 10px; border-bottom: 1px solid #ccc; padding-bottom: 5px; text-transform: uppercase; color: #0f4c75; }
+    .experience, .education, .project { margin-bottom: 15px; page-break-inside: avoid; }
+    .experience-title, .project-title { font-weight: 600; font-size: 15px; }
+    .company { font-style: italic; color:orange; margin-bottom: 5px; }
+    .experience-details, .project-details { margin-left: 20px; font-size: 13px; list-style: disc; }
+    .education-period { font-weight: 600; }
+    .education-details { font-size: 13px; margin-left: 15px; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .cv-container { flex-direction: column; }
+      .left-col, .right-col { width: 100%; }
+      .left-col { text-align: center; }
+    }
+
+    /* Impression PDF */
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+        margin: 0;
+      }
+
+      .cv-container {
+        box-shadow: none;
+        margin: 0;
+        width: 210mm; /* Largeur A4 */
+        height: 297mm; /* Hauteur A4 */
+        display: flex;
+        flex-direction: row !important;
+        overflow: hidden;
+        page-break-inside: avoid;
+      }
+
+      .left-col, .right-col {
+        height: 100%;
+        overflow: hidden;
+      }
+
+      .left-col {
+        color: #fff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .skills-list li, .qualities-list li, .interests-list li {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      /* Ajuster taille police pour PDF */
+      body, .cv-container, .left-col, .right-col {
+        font-size: 12px;
+      }
+
+      /* Eviter les sauts de page à l’intérieur des sections */
+      .section, .right-section, .experience, .project, .education, .header {
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-container">
+    <!-- Colonne gauche -->
+    <div class="left-col">
+      <div class="profile">
+        <h2>Muteba Muteba Junior</h2>
+        <h4>Ingénieur en Cybersécurité</h4>
+      </div>
+      <div class="section">
+        <h3>Coordonnées</h3>
+        <ul>
+          <li><i class="fas fa-phone"></i>+243 990 835 638</li>
+          <li><i class="fas fa-envelope"></i>juniormuteba10@gmail.com</li>
+          <li><i class="fas fa-map-marker-alt"></i> Av. Des Oliviers, N°10, Q/Industriel, C/Limete, 11ème rue</li>
+        </ul>
+      </div>
+      <div class="section">
+        <h3>Compétences</h3>
+        <ul class="skills-list">
+          <li>Cybersécurité</li>
+          <li>Développement d’applications & logiciels</li>
+          <li>Gestion des bases de données</li>
+          <li>Systèmes d'information</li>
+        </ul>
+      </div>
+      <div class="section">
+        <h3>Qualités</h3>
+        <ul class="qualities-list">
+          <li>Créatif</li>
+          <li>Rigoureux</li>
+          <li>Relationnel</li>
+        </ul>
+      </div>
+      <div class="section">
+        <h3>Langues</h3>
+        <ul>
+          <li><i class="fas fa-language"></i> Français — Professionnel</li>
+          <li><i class="fas fa-language"></i> Lingala — Professionnel</li>
+          <li><i class="fas fa-language"></i> Anglais — Intermédiaire</li>
+        </ul>
+      </div>
+      <div class="section">
+        <h3>Centres d’intérêt</h3>
+        <ul class="interests-list">
+          <li><i class="fas fa-futbol"></i> Sport</li>
+          <li><i class="fas fa-gamepad"></i> Jeux vidéo</li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- Colonne droite -->
+    <div class="right-col">
+      <div class="header">
+        <div class="name">Muteba Muteba Junior</div>
+        <div class="title">Ingénieur en Cybersécurité</div>
+        <div class="description">Passionné par la cybersécurité et l’innovation technologique, je développe et optimise des solutions fiables et sécurisées pour dépasser les attentes.</div>
+      </div>
+      <div class="right-section">
+        <h3>Expériences Professionnelles</h3>
+        <div class="experience">
+          <div class="experience-title">Stagiaire en Innovation Technologique</div>
+          <div class="company">BNB INNOTECH</div>
+          <ul class="experience-details">
+            <li>Développement d'une application web d'archivage complète</li>
+            <li>Participation aux projets d'innovation technologique</li>
+            <li>Optimisation des processus de gestion documentaire</li>
+          </ul>
+        </div>
+        <div class="experience">
+          <div class="experience-title">Stagiaire IT & Développement</div>
+          <div class="company">VODACOM SA</div>
+          <ul class="experience-details">
+            <li>Deux semaines dans le département IT</li>
+            <li>Deux semaines en base de données & développement</li>
+          </ul>
+        </div>
+      </div>
+      <div class="right-section">
+        <h3>Projets Académiques</h3>
+        <div class="project">
+          <div class="project-title">Application de recommandation académique</div>
+          <ul class="project-details">
+            <li>Plateforme web pour orienter les étudiants vers une spécialisation</li>
+            <li>Tests pratiques et système de suggestion intelligente</li>
+          </ul>
+        </div>
+        <div class="project">
+          <div class="project-title">Gestionnaire de mots de passe sécurisé</div>
+          <ul class="project-details">
+            <li>Stockage et gestion sécurisée des mots de passe</li>
+            <li>Alertes en cas de mot de passe faible ou expiré</li>
+          </ul>
+        </div>
+      </div>
+      <div class="right-section">
+        <h3>Formations</h3>
+        <div class="education">
+          <div class="education-period">2021 - 2025 :</div>
+          <div class="education-details">Licence en Sciences Informatiques, Département Génie Logiciel, Spécialisation Cybersécurité — Université Protestante au Congo. Mention Distinction.</div>
+        </div>
+        <div class="education">
+          <div class="education-period">2019 :</div>
+          <div class="education-details">Diplôme d’État en Biologie Chimie — Collège Saint Etienne</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
