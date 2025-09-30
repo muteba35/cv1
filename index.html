@@ -50,51 +50,6 @@
       .left-col { text-align: center; }
     }
 
-    /* Impression PDF */
-    @media print {
-      body {
-        background: #fff;
-        padding: 0;
-        margin: 0;
-      }
-
-      .cv-container {
-        box-shadow: none;
-        margin: 0;
-        width: 210mm; /* Largeur A4 */
-        height: 297mm; /* Hauteur A4 */
-        display: flex;
-        flex-direction: row !important;
-        overflow: hidden;
-        page-break-inside: avoid;
-      }
-
-      .left-col, .right-col {
-        height: 100%;
-        overflow: hidden;
-      }
-
-      .left-col {
-        color: #fff !important;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-
-      .skills-list li, .qualities-list li, .interests-list li {
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-
-      /* Ajuster taille police pour PDF */
-      body, .cv-container, .left-col, .right-col {
-        font-size: 12px;
-      }
-
-      /* Eviter les sauts de page à l’intérieur des sections */
-      .section, .right-section, .experience, .project, .education, .header {
-        page-break-inside: avoid;
-      }
-    }
   </style>
 </head>
 <body>
